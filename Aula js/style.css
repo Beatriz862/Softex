@@ -1,0 +1,20 @@
+body{
+    color: rgb(142, 109, 168);
+    background-color: beige;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align-last: center;
+    padding: 40px;
+
+}
+
+h1{
+    color: purple;
+}
+button{
+padding: 10PX 20PX;
+font-size: 16px;
+background-color: rgb(201, 198, 193);
+border: fine line;
+cursor: pointer; 
+
+}
